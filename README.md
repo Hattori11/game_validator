@@ -1,5 +1,5 @@
 # 🎮 Validador de um final de game
-A ideia do projeto é ser a camada final de um jogo. Ele irá validar os dados finais de uma partida e gerará um relatório
+A ideia do projeto é ser a camada final de uma partida de um jogo. Ele irá validar os dados finais de uma partida e gerará um relatório
 
 ## Conceitos que serão aplicados
 - Operadores aritméticos
@@ -15,3 +15,4 @@ node index.js
 ## Ideias futuras
 - Gerar relatórios em arquivo (.txt ou .md)
 - Uma interface personalizada dependendo do relatório
+- Entrada dinamica
